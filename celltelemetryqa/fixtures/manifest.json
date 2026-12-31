@@ -1,0 +1,17 @@
+{
+  "run_id": "run_a",
+  "sample_interval_ms": 100,
+  "expected_channels": [
+    "voltage_V",
+    "current_A",
+    "temperature_C",
+    "state_of_charge"
+  ],
+  "expected_units": {
+    "voltage_V": "V",
+    "current_A": "A",
+    "temperature_C": "C",
+    "state_of_charge": "fraction"
+  },
+  "expected_duration_ms": 1900
+}
